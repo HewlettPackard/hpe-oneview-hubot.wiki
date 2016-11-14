@@ -24,9 +24,9 @@ See "Manual Install" section below if needed for troubleshooting...
 
    `cd git`
 
-   `git clone ssh://github.hpe.com/daniel-t-reed/oneview-hubot.git`
+   ` git clone https://github.com/HewlettPackard/hpe-oneview-hubot.git`
 
-   `cd oneview-hubot`
+   `cd hpe-oneview-hubot`
 
 5. `#` Log into hub.docker.hpecorp.net
 
