@@ -28,9 +28,9 @@ See "Manual Install" section below if needed for troubleshooting...
 
    `cd hpe-oneview-hubot`
 
-5. `#` Log into hub.docker.hpecorp.net
+5. `#` Log into Docker
 
-   `docker login hub.docker.hpecorp.net` # Enter your HPE email and HPE password
+   `docker login` # Enter your Docker credentials
 
 6. `#` Docker Pull
 
