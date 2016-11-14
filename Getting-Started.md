@@ -24,7 +24,7 @@ See "Manual Install" section below if needed for troubleshooting...
 
    `cd git`
 
-   ` git clone https://github.com/HewlettPackard/hpe-oneview-hubot.git`
+   `git clone https://github.com/HewlettPackard/hpe-oneview-hubot.git`
 
    `cd hpe-oneview-hubot`
 
@@ -62,7 +62,7 @@ Press ENTER to continue...`  # Now update the IP and save the file...  Then foll
 
 1. `#` Pull from Git
 
-   `cd ~/git/oneview-hubot/`
+   `cd ~/git/hpe-oneview-hubot/`
 
    `git pull --rebase origin master` # or just `git pull --rebase`
 
@@ -94,13 +94,17 @@ To get started with this project clone this repo, install node.js and npm and in
 
 1. `#` Clone this repo
 
-   `cd`
+   `cd $HOME`
+
+   `cd $USERPROFILE` # This is for Windows, but if you're on Linux this will be a no-op, so running both cd commands in this order should work for any OS
 
    `mkdir git` #if not already created...
 
    `cd git`
 
-   `git clone ssh://github.hpe.com/daniel-t-reed/oneview-hubot.git`
+   `git clone https://github.com/HewlettPackard/hpe-oneview-hubot.git`
+
+   `cd hpe-oneview-hubot`
 
 2. `#` Install node.js v6.9.1 and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node)
 
@@ -137,15 +141,15 @@ To get started with this project clone this repo, install node.js and npm and in
    * `#` Bot adapter: `slack` (default is `campfire`)
 
 
-4. `#` From the _oneview-hubot_ directory install gulp:
+4. `#` From the _hpe-oneview-hubot_ directory install gulp:
 
-   `cd ../oneview-hubot/`
+   `cd ../hpe-oneview-hubot/`
 
    `sudo npm install --global gulp`
 
    `sudo npm install`
 
-5. `#` Now copy the _oneview-hubot/oneview-configuration.json_ into the directory where Hubot was installed.
+5. `#` Now copy the _hpe-oneview-hubot/oneview-configuration.json_ into the directory where Hubot was installed.
 
    `cp oneview-configuration.json ../hubot/`
 
@@ -155,9 +159,9 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `vi oneview-configuration.json`  # Change IP to point to your OneView instance...
 
-7. `#` From the _oneview-hubot_ directory run gulp watch
+7. `#` From the _hpe-oneview-hubot_ directory run gulp watch
 
-   `cd ../oneview-hubot`
+   `cd ../hpe-oneview-hubot`
 
    `gulp watch` #If this doesn't work on Cygwin, try restarting the terminal first
 
