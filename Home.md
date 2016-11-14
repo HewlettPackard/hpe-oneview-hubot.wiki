@@ -1,5 +1,5 @@
 Welcome to the HPE OneView Hubot project.  If you are interested in using or contributing to this project please
-learn how to [get started](https://github.hpe.com/daniel-t-reed/oneview-hubot/wiki/Getting-Started).
+learn how to [get started](https://github.com/HewlettPackard/hpe-oneview-hubot/wiki/Getting-Started).
 
 The HPE OneView Hubot script currently supports a limited number of operations.  The list below describes the most basic ways of interacting with OV with the Hubot script.
 
