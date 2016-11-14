@@ -14,8 +14,6 @@ See "Manual Install" section below if needed for troubleshooting...
 
    `export HUBOT_SLACK_TOKEN=oxob-102069746902-EhBO8a3WdEHEtvgDSL7kPBQ4` # Use your own token here...
 
-   `export http_proxy=http://proxy.houston.hpecorp.net:8088` # Use your own proxy, or skip this step if no proxy needed
-
 4. `#` Clone this repo
 
    `cd $HOME`
