@@ -4,7 +4,7 @@ See "Manual Install" section below if needed for troubleshooting...
 
 ## One-time setup
 
-1. [Install Docker](https://docs.docker.com/engine/installation/), if not already installed (for Windows < 10 & Mac, [Install Docker Toolbox](https://docs.docker.com/toolbox/overview/))
+1. [Install Docker](https://docs.docker.com/engine/installation/), if not already installed (for Windows & Mac, [Install Docker Toolbox](https://docs.docker.com/toolbox/overview/))
 
 2. Install Git if not already done, and create a `git` directory in C:/users/NAME (Windows NOT /c/cygwin64/home/NAME--required for mapping volumes with Docker) or /home/NAME (Linux/Mac) 
 
