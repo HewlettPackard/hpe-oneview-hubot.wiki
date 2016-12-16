@@ -21,6 +21,8 @@ See "Manual Install" section below if needed for troubleshooting...
    `cd $USERPROFILE` # This is for Windows, but if you're on Linux this will be a no-op, so running both cd commands in this order should work for any OS
 
    `cd git`
+   
+   `git config --global http.proxy http://proxy.houston.hpecorp.net:8088`  # This may be required if you encounter issues trying to clone the repo in the next step
 
    `git clone https://github.com/HewlettPackard/hpe-oneview-hubot.git`
 
