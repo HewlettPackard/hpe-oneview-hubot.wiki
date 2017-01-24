@@ -195,6 +195,8 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `npm install amqp`
 
+   `npm install hubot-conversation`
+
 8. `#` Now from the _hubot _directory run `bin/hubot`
 
    `cd ../hubot/`
