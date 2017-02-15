@@ -98,7 +98,7 @@ NOTES for Windows (Cygwin) installs:
 
 To get started with this project clone this repo, install node.js and npm and install Hubot.
 
-1. `#` Clone this repo
+1. `#` Clone this repo.
 
    `cd $HOME`
 
@@ -112,7 +112,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `cd hpe-oneview-hubot`
 
-2. `#` Install node.js v6.9.1 and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node)
+2. `#` Install node.js v6.9.1 and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node).
 
    For Windows, install [node.js](https://nodejs.org/en/download/current/)
 
@@ -147,7 +147,7 @@ To get started with this project clone this repo, install node.js and npm and in
    * `#` Bot adapter: `slack` (default is `campfire`)
 
 
-4. `#` From the _hpe-oneview-hubot_ directory install gulp:
+4. `#` From the _hpe-oneview-hubot_ directory install gulp.
 
    `cd ../hpe-oneview-hubot/`
 
@@ -159,19 +159,23 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `cp oneview-configuration.json ../hubot/`
 
-6. `#` Modify the copied _oneview-configuration.json_ to point to your OneView instance 
+6. `#` Modify the copied _oneview-configuration.json_ to point to your OneView instance .
 
    `cd ../hubot/`
 
    `vi oneview-configuration.json`  # Change IP to point to your OneView instance...
 
-7. `#` From the _hpe-oneview-hubot_ directory run gulp watch
+7. `#` From the _hpe-oneview-hubot_ directory run gulp watch.
 
    `cd ../hpe-oneview-hubot`
 
    `gulp watch` #If this doesn't work on Cygwin, try restarting the terminal first
 
-   `#` If this doesn't work, try installing dependencies first:
+8. `#` Now from the _hubot_ directory install the NPM modules and start Hubot.
+
+   `cd ../hubot/`
+
+   Install the required NPM modules:
 
    `npm install --save-dev babel-core`
 
@@ -197,11 +201,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `npm install hubot-conversation`
 
-8. `#` Now from the _hubot _directory run `bin/hubot`
-
-   `cd ../hubot/`
-
-   `bin/hubot`
+   Start hubot `bin/hubot`
 
    `#` Hubot should be running now with the OneView script.
 
