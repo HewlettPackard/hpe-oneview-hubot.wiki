@@ -6,7 +6,8 @@ The HPE OneView Hubot script currently supports a limited number of operations. 
 **Server Hardware**
 * turn/power on/off _hardware-name_
 * get/list/show all hardware
-* get/list/show _hardware-name_ utilization
+* get/list/show _hardware-name_ utilization (CPU and network)
+* get/list/show _hardware-name_ all utilization (CPU, temp, power and network)
 * get/list/show _hardware-name_
 
 **Server Profile Templates**
