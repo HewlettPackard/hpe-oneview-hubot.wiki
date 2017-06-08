@@ -1,0 +1,42 @@
+To get started building and running a local instance of Hubot with this project you’ll need git, node.js (version 6 or 7) and npm installed locally.  Hubot and the project source should be installed in separate directories but in the same top level directory.
+1. **Install Hubot**
+
+   `npm install -g yo generator-hubot`
+
+   `mkdir hubot`
+
+   `cd hubot`
+
+   `yo hubot` (configure your bot at this step)
+
+2. **Clone this project**
+
+   `git clone https://github.com/HewlettPackard/hpe-oneview-hubot.git`
+
+3. **Build the project's source**
+
+   From the project’s source directory install babel and presets:
+
+   `npm i babel-cli babel-preset-es2015 babel-plugin-transform-function-bind`
+
+   From the project’s source directory compile with babel:
+
+   `./node_modules/.bin/babel src -d ../hubot/scripts`
+
+4. **Install project dependencies**
+
+   From the hubot directory install dependencies:
+   
+   `npm install ../hpe-oneview-hubot/`
+
+5. **Setup OneView appliance information**
+
+   From the hubot directory: `cp ../hpe-oneview-hubot/oneview-configuration.json .`
+
+   Modify the oneview-configuration.json with your OneView appliance information
+
+6. **Start hubot**
+
+   `bin/hubot`
+   
+   
