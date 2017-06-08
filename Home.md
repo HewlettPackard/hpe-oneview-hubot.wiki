@@ -1,4 +1,4 @@
-Welcome to the HPE OneView Hubot project.  To run this project locally please visit the [Quickstart](/Quickstart) guide.  If you are interested in contributing to this project please read the [Getting Started](Getting-Started-for-Developers) guide.
+Welcome to the HPE OneView Hubot project.  To run this project locally please visit the [Quickstart](Quickstart) guide.  If you are interested in contributing to this project please read the [Getting Started](Getting-Started-for-Developers) guide.
 
 The HPE OneView Hubot script currently supports a limited number of operations.  The list below describes the most basic ways of interacting with OV with the Hubot script.
 
