@@ -1,4 +1,4 @@
-Welcome to the HPE OneView Hubot project.  To run this project locally please visit the [Quickstart](https://github.com/HewlettPackard/hpe-oneview-hubot/wiki/Quickstart) guide.  If you are interested in using or contributing to this project please read the [Getting Started](https://github.com/HewlettPackard/hpe-oneview-hubot/wiki/Getting-Started) guide.
+Welcome to the HPE OneView Hubot project.  To run this project locally please visit the [Quickstart](https://github.com/HewlettPackard/hpe-oneview-hubot/wiki/Quickstart) guide.  If you are interested in using or contributing to this project please read the [Getting Started](https://github.com/HewlettPackard/hpe-oneview-hubot/wiki/Getting-Started-for-Developers) guide.
 
 The HPE OneView Hubot script currently supports a limited number of operations.  The list below describes the most basic ways of interacting with OV with the Hubot script.
 
