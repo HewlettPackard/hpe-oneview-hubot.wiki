@@ -36,7 +36,7 @@ See "Manual Install" section below if needed for troubleshooting...
 
    `./docker_pull.sh` # This should take a minute or 2 if you have not done it before, then just seconds thereafter...
 
-7. `#` Run ./docker_run.sh for your first time.  It will copy the config file to your $USERPROFILE (Windows--C:/user/NAME) or $HOME (/home/NAME for Linux) directory, and let you update it with your OneView IP... 
+7. `#` Run ./docker_run.sh for your first time.  It will copy the config file to your $USERPROFILE (Windows--C:/user/NAME) or $HOME (/home/NAME for Linux) directory, and let you update it with your HPE OneView IP... 
 
    `./docker_run.sh` # and follow the instructions, namely....
 
@@ -98,13 +98,13 @@ NOTES for Windows (Cygwin) installs:
 
 To get started with this project clone this repo, install node.js and npm and install Hubot.
 
-1. `#` Clone this repo.
+1. Clone this repo
 
    `cd $HOME`
 
-   `cd $USERPROFILE` # This is for Windows, but if you're on Linux this will be a no-op, so running both cd commands in this order should work for any OS
+   `cd $USERPROFILE` (This is for Windows, but if you're on Linux this will be a no-op, so running both cd commands in this order should work for any OS)
 
-   `mkdir git` #if not already created...
+   `mkdir git` (If not already created)
 
    `cd git`
 
@@ -112,7 +112,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `cd hpe-oneview-hubot`
 
-2. `#` Install node.js v6.9.1 and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node).
+2. Install node.js v6.9.1 and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node)
 
    For Windows, install [node.js](https://nodejs.org/en/download/current/)
 
@@ -122,13 +122,13 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `sudo apt-get install -y nodejs npm`
 
-    `#` If you run into issues with unmet dependencies:
+   If you run into issues with unmet dependencies:
 
    `sudo apt-get install aptitude`
 
    `sudo aptitude install -y nodejs npm`
 
-3. `#`Install Hubot: [https://hubot.github.com/docs/](https://hubot.github.com/docs/).  This should be installed in a separate directory from where the _oneview-hubot_ source code was cloned.
+3. Install Hubot: [https://hubot.github.com/docs/](https://hubot.github.com/docs/).  This should be installed in a separate directory from where the _oneview-hubot_ source code was cloned
 
    `sudo npm install -g yo generator-hubot`
 
@@ -138,76 +138,49 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `yo hubot`
 
-   * `#` Owner: `Your hpe email`
+   * Owner: `Your email address`
 
-   * `#` Bot name: `jesse-bot` # but use your own name
+   * Bot name: `my-bot` # but use your own name
 
-   * `#` Description: (default is fine)
+   * Description: (default is fine)
 
-   * `#` Bot adapter: `slack` (default is `campfire`)
+   * Bot adapter: `slack` (default is `campfire`)
 
-
-4. `#` From the _hpe-oneview-hubot_ directory install gulp.
+4. From the _hpe-oneview-hubot_ install project dependencies
 
    `cd ../hpe-oneview-hubot/`
 
-   `sudo npm install --global gulp`
+   `npm install`
 
-   `sudo npm install`
-
-5. `#` Now copy the _hpe-oneview-hubot/oneview-configuration.json_ into the directory where Hubot was installed.
+5. Now copy the _hpe-oneview-hubot/oneview-configuration.json_ into the directory where Hubot was installed
 
    `cp oneview-configuration.json ../hubot/`
 
-6. `#` Modify the copied _oneview-configuration.json_ to point to your OneView instance .
+6. Modify the copied _oneview-configuration.json_ to point to your HPE OneView instance
 
    `cd ../hubot/`
 
-   `vi oneview-configuration.json`  # Change IP to point to your OneView instance...
+   `vi oneview-configuration.json` (Change IP to point to your HPE OneView instance)
 
-7. `#` From the _hpe-oneview-hubot_ directory run gulp watch.
+7. From the _hpe-oneview-hubot_ directory run gulp watch
 
    `cd ../hpe-oneview-hubot`
 
-   `gulp watch` #If this doesn't work on Cygwin, try restarting the terminal first
+   `gulp watch` (If this doesn't work on Cygwin, try restarting the terminal first)
 
-8. `#` Now from the _hubot_ directory install the NPM modules and start Hubot.
+8. Now from the _hubot_ directory install the project's dependencies
 
-   `cd ../hubot/`
+   `cd ../hubot/`   
 
-   Install the required NPM modules:
-
-   `npm install --save-dev babel-core`
-
-   `npm install --save-dev babel-register`
-
-   `npm install --save-dev gulp-babel`
-
-   `npm install --save-dev gulp-task-listing`
-
-   `npm install nlp_compromise`
-
-   `npm install fuzzyset.js`
-
-   `npm install d3`
-
-   `npm install jsdom`
-
-   `npm install svg2png`
-
-   `npm install request-promise`
-
-   `npm install amqp`
-
-   `npm install hubot-conversation`
+   `npm install`
 
    Start hubot `bin/hubot`
 
-   `#` Hubot should be running now with the OneView script.
+   Hubot should be running now with the HPE OneView script
 
-9. `#` Test your bot...
+9. Test your bot...
 
    `@hubot list all server hardware`
 
-   `#` If you got a large JSON back, congratulations!
+   If you get a large JSON back, congratulations!
 
