@@ -27,7 +27,7 @@ To get started building and running a local instance of Hubot with this project 
 
    From the hubot directory install dependencies:
    
-   `npm install ../hpe-oneview-hubot/`
+   `npm install --only=prod ../hpe-oneview-hubot/`
 
 5. **Setup OneView appliance information**
 
