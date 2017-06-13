@@ -15,13 +15,9 @@ To get started building and running a local instance of Hubot with this project 
 
 3. **Build the project's source**
 
-   From the project’s source directory install babel and presets:
+   From the project’s source directory:
 
-   `npm i babel-cli babel-preset-es2015 babel-plugin-transform-function-bind`
-
-   From the project’s source directory compile with babel:
-
-   `./node_modules/.bin/babel src -d ../hubot/scripts`
+   `npm run prepublish`
 
 4. **Install project dependencies**
 
