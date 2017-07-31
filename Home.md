@@ -5,6 +5,8 @@ The HPE OneView Hubot script currently supports a limited number of operations. 
 **Server Hardware**
 * turn/power on/off _hardware-name_
 * get/list/show all hardware
+* get/list/show all critical/warning/ok/disabled hardware
+* get/list/show all powered on/powered off hardware
 * get/list/show _hardware-name_ utilization (CPU and network)
 * get/list/show _hardware-name_ all utilization (CPU, temp, power and network)
 * get/list/show _hardware-name_
@@ -22,6 +24,14 @@ The HPE OneView Hubot script currently supports a limited number of operations. 
 **Server Profiles**
 * get/list/show all profiles
 * get/list/show _profile-name_
+* get/list/show all ok/warning/critical/disabled profiles
 * get/list/show _profile-name_ compliance
 * update/make _profile-name_ compliant
 * turn/power on/off _profile-name_
+
+**Alerts**
+* get/list/show all active/locked/cleared critical/warning/ok/disabled alerts from today/last 7 days/last 30 days
+* get/list/show last _number_ alerts
+
+**Miscellaneous**
+* show (oneview) dashboard
