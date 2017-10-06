@@ -26,7 +26,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
 
-   `sudo apt-get install -y nodejs npm`
+   `sudo apt-get install -y nodejs`
 
    If you run into issues with unmet dependencies:
 
