@@ -78,7 +78,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `cd ../hubot/`   
 
-   `npm install`
+   `npm install ../hpe-oneview-hubot/`
 
    Start hubot `bin/hubot`
 
