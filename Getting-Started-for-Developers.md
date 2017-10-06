@@ -32,7 +32,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `sudo apt-get install aptitude`
 
-   `sudo aptitude install -y nodejs npm`
+   `sudo aptitude install -y nodejs`
 
 3. Install Hubot: [https://hubot.github.com/docs/](https://hubot.github.com/docs/).  This should be installed in a separate directory from where the _oneview-hubot_ source code was cloned
 
