@@ -18,13 +18,13 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `cd hpe-oneview-hubot`
 
-2. Install node.js v6.9.1 and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node)
+2. Install node.js v7.x and npm v3.10.8: [https://docs.npmjs.com/getting-started/installing-node](https://docs.npmjs.com/getting-started/installing-node)
 
    For Windows, install [node.js](https://nodejs.org/en/download/current/)
 
    For Linux:
 
-   `curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
+   `curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -`
 
    `sudo apt-get install -y nodejs`
 
@@ -66,7 +66,7 @@ To get started with this project clone this repo, install node.js and npm and in
 
    `cd ../hubot/`
 
-   `vi oneview-configuration.json` (Change IP to point to your HPE OneView instance)
+   `vi oneview-configuration.json` (Change the applianceIp(s) to point to your HPE OneView instance(s), change the chatRoom value to either the Slack channel or Flowdock/HipChat room you want the bot to participate in)
 
 7. From the _hpe-oneview-hubot_ directory run gulp watch
 
