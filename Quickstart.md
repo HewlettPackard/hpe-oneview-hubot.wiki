@@ -32,6 +32,8 @@ To get started building and running a local instance of Hubot with this project 
 
    From the project’s source directory:
 
+   `npm install --only=dev`
+
    `npm run prepublish`
 
 4. **Install project dependencies**
