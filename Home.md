@@ -12,6 +12,8 @@ The HPE OneView Hubot script currently supports a limited number of operations. 
 * get/list/show _hardware-name_
 * get/list/show all hardware with uuid light (on/off)
 * get/list/show hardware with asset tag (asset tag name)
+* get/list/show hardware with profiles
+* get/list/show hardware (without/with no) profiles
 
 **Server Profile Templates**
 * get/list/show all templates
